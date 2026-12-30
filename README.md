@@ -1,3 +1,5 @@
+> **Manydroid has moved: [github.com/MaxUaLLM/manydroid](https://github.com/MaxUaLLM/manydroid).** Nothing changes here any more. New versions, downloads and issues are there.
+
 <img src="docs/images/wall-light.png" alt="Eleven devices in the browser: two games of 2048 selected and controlled together, a text editor, a notes app, a file manager, a tablet, and two that are off">
 
 # Manydroid
